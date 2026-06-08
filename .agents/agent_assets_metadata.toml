@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "NsURtn-fD3rbHEu-oWn9a"
+uri = "file://artifacts/studio-site/src/assets/images/hero-bg.png"
+type = "image"
+title = "Dark fantasy world hero background"
+
+[[generated]]
+id = "F2AE7IhCuFVVp50ZsSOpj"
+uri = "file://artifacts/studio-site/src/assets/images/ashenblade.png"
+type = "image"
+title = "Ashenblade game cover art"
+
+[[generated]]
+id = "MBExfcyf2jwqCHl-OEJ2q"
+uri = "file://artifacts/studio-site/src/assets/images/fallen-gods.png"
+type = "image"
+title = "Realm of the Fallen Gods cover"
+
+[[generated]]
+id = "TP2K9HLel3hQtpJkuYBDE"
+uri = "file://artifacts/studio-site/src/assets/images/ironclad.png"
+type = "image"
+title = "Ironclad Chronicles game cover"
+
+[[generated]]
+id = "lIxJV1S3Ugr2uTkVBIMi-"
+uri = "file://artifacts/studio-site/src/assets/images/shadowrift.png"
+type = "image"
+title = "Shadowrift game cover art"
+
+[[generated]]
+id = "G-ceLTdO5Z2kHhClUUXQB"
+uri = "file://artifacts/studio-site/src/assets/images/voidborn.png"
+type = "image"
+title = "Voidborn Legacy game cover"
+
+[[generated]]
+id = "M7VWObqkMaQL5JK-FvS8v"
+uri = "file://artifacts/studio-site/src/assets/images/studio.png"
+type = "image"
+title = "Cinematic game studio workspace"
+
+[[generated]]
+id = "0aQy1GKQQyxbgb9rDUuhr"
+uri = "file://artifacts/studio-site/src/assets/images/character.png"
+type = "image"
+title = "Mythic dark fantasy character art"
